@@ -14,6 +14,13 @@ const nextConfig: NextConfig = {
       { source: "/formazione", destination: "/#esperienza", permanent: true },
       { source: "/contact", destination: "/#contatti", permanent: true },
       { source: "/projects", destination: "/#progetti", permanent: true },
+      // Vecchie landing servizi, rimosse: confluiscono nella nuova pagina servizi.
+      ...["/it/automazioni-freelance", "/it/automazione-ai-pmi-industriali", "/it/sviluppo-web-app-saas"].map(
+        (source) => ({ source, destination: "/sviluppo-web-app-automazioni", permanent: true })
+      ),
+      ...["/en/automation-for-freelancers", "/en/industrial-ai-automation", "/en/saas-web-app-development"].map(
+        (source) => ({ source, destination: "/sviluppo-web-app-automazioni?lang=en", permanent: true })
+      ),
     ];
   },
 };

@@ -1,10 +1,10 @@
 {
   "site": {
     "metadata": {
-      "defaultTitle": "Alessio Quagliara | Sviluppatore web",
-      "defaultDescription": "Sviluppo applicazioni web e studio Ingegneria Informatica. Qui ci sono i progetti a cui ho lavorato e gli articoli che scrivo.",
+      "defaultTitle": "Alessio Quagliara | Sviluppatore web app e automazioni",
+      "defaultDescription": "Sviluppo web app e automazioni in Python, C e C++ per freelancer e PMI. Como. Qui ci sono i progetti e gli articoli che scrivo.",
       "ogTitle": "Alessio Quagliara",
-      "ogDescription": "Sviluppo applicazioni web e studio Ingegneria Informatica.",
+      "ogDescription": "Web app e automazioni in Python, C e C++. Como.",
       "locale": "it_IT"
     },
     "layout": {
@@ -13,13 +13,14 @@
         "about": "Chi sono",
         "experience": "Esperienza",
         "projects": "Progetti",
-        "blog": "Blog",
-        "contact": "Contatti",
         "languageLabel": "Lingua",
         "languageIt": "IT",
         "languageEn": "EN",
         "openMenu": "Apri menu",
-        "closeMenu": "Chiudi menu"
+        "closeMenu": "Chiudi menu",
+        "services": "Servizi",
+        "blog": "Blog",
+        "contact": "Contatti"
       },
       "footer": {
         "allRightsReserved": "Tutti i diritti riservati.",
@@ -29,14 +30,14 @@
     },
     "home": {
       "metadata": {
-        "title": "Alessio Quagliara | Sviluppo web e Ingegneria Informatica",
-        "description": "Sviluppo applicazioni web e studio Ingegneria Informatica. Qui raccolgo i progetti a cui ho lavorato e scrivo di sviluppo software."
+        "title": "Alessio Quagliara | Web app e automazioni a Como",
+        "description": "Sviluppatore di web app e automazioni (Python, C, C++) a Como. Per freelancer e PMI che vogliono meno lavoro manuale ripetitivo. Progetti e blog."
       },
       "hero": {
-        "eyebrow": "Sviluppatore web · Ingegneria Informatica",
+        "eyebrow": "Web app & automazioni · Como",
         "title": "Sono Alessio Quagliara.",
-        "subtitle": "Sviluppo applicazioni web e studio ingegneria informatica.",
-        "description": "Qui raccolgo i progetti a cui ho lavorato e scrivo di sviluppo software: scelte, tentativi e cose che sto ancora imparando.",
+        "subtitle": "Sviluppo web app e automazioni. Python, C e C++.",
+        "description": "Per freelancer e PMI che fanno ancora a mano roba ripetitiva. Intanto studio Ingegneria Informatica e scrivo di scelte, tentativi e cose che non mi sono riuscite.",
         "ctaProjects": "Progetti",
         "ctaBlog": "Articoli",
         "photoAlt": "Ritratto di Alessio Quagliara"
@@ -45,17 +46,22 @@
         "label": "Chi sono",
         "title": "In breve",
         "paragraphs": [
-          "Studio Ingegneria Informatica a UNINETTUNO, indirizzo Sistemi Intelligenti.",
-          "In Spotex ho sviluppato siti e applicazioni web per clienti. Oggi lavoro anche in magazzino."
+          "Studio Ingegneria Informatica a UNINETTUNO, indirizzo Sistemi Intelligenti. Lavoro soprattutto in C, C++ e Python.",
+          "Per quasi 4 anni, con Spotex, ho fatto siti e web app per clienti: richieste, scadenze e risorse sempre troppo poche.",
+          "Oggi faccio web app e automazioni per freelancer e PMI. E lavoro in magazzino, dove guardo flussi e punti di attrito. Materiale gratis."
         ],
         "stackTitle": "Cosa uso",
         "stack": [
           "Python",
+          "C",
+          "C++",
           "Flask",
           "Jinja2",
           "HTMX",
-          "C",
-          "Docker"
+          "JavaScript",
+          "PHP",
+          "Docker",
+          "API REST"
         ]
       },
       "experience": {
@@ -64,14 +70,19 @@
         "workTitle": "Lavoro",
         "work": [
           {
-            "period": "Oggi",
+            "period": "Da nov 2026",
+            "title": "Web app e automazioni",
+            "text": "Integro piattaforme e API, sistemo dati, costruisco tool interni. Meno lavoro manuale per freelancer e PMI."
+          },
+          {
+            "period": "Dal 2022",
             "title": "Magazzino",
-            "text": "Lavoro anche in magazzino, mentre studio."
+            "text": "Faccio il magazziniere. Poco da dire, ma da lì si vede come lavorano davvero le aziende."
           },
           {
             "period": "2023–2026",
             "title": "Spotex SRL",
-            "text": "Software house fondata con dei soci, poi chiusa. Ci ho sviluppato siti e applicazioni web per clienti."
+            "text": "Co-fondatore. Software house con dei soci, poi chiusa. Web app, backend, integrazioni e deploy per clienti."
           },
           {
             "period": "2022",
@@ -79,9 +90,14 @@
             "text": "La prima web agency. Clienti sì, margini no. Da lì ho spostato tutto sullo sviluppo."
           },
           {
-            "period": "2019–2021",
+            "period": "2020–2023",
             "title": "Lyara e dropshipping",
             "text": "Shopify, ads, copy, contenuti. Ci ho rimesso soldi, ci ho guadagnato mestiere."
+          },
+          {
+            "period": "2017–2022",
+            "title": "Bennet",
+            "text": "Macellaio, salumiere, scaffalista. Il risultato doveva essere pronto ogni giorno, non \"quando il progetto è finito\"."
           }
         ],
         "educationTitle": "Formazione",
@@ -105,6 +121,16 @@
             "period": "2012–2016",
             "title": "Diploma Tecnico Automazione",
             "text": "Istituto Tecnico Padri Somaschi. Automazione, elettronica, PLC."
+          },
+          {
+            "period": "Certificazione",
+            "title": "Fondamenti di intelligenza artificiale",
+            "text": "Apprendimento automatico, le basi."
+          },
+          {
+            "period": "Certificazione",
+            "title": "Fondamenti di architettura software",
+            "text": "Come si tiene in piedi un software. Le basi."
           }
         ]
       },
@@ -123,7 +149,7 @@
       "contact": {
         "label": "Contatti",
         "title": "Due righe bastano",
-        "text": "Un'opportunità di lavoro, una proposta, una domanda su un progetto o un articolo? La mail è sempre quella.",
+        "text": "Un processo che fai ancora a mano, una web app, una proposta di lavoro o una domanda su un articolo? La mail è sempre quella.",
         "cta": "Scrivimi una mail",
         "book": "Parliamone"
       }
@@ -176,6 +202,85 @@
         "title": "Questo percorso è appena iniziato.",
         "text": "Sto ancora raccogliendo esperimenti ed errori. Torna presto o esplora tutto.",
         "cta": "Vedi tutti gli articoli"
+      }
+    },
+    "services": {
+      "metadata": {
+        "title": "Sviluppo web app e automazioni a Como | Alessio Quagliara",
+        "description": "Web app e automazioni su misura per freelancer e PMI. Meno lavoro manuale ripetitivo, meno tempo e soldi buttati. Python, C, C++. Como."
+      },
+      "hero": {
+        "eyebrow": "Servizi · Como",
+        "title": "Sviluppo web app e automazioni per freelancer e PMI.",
+        "text": "Ogni ora passata a copiare dati da un programma all'altro la paghi. Con il tuo tempo o con uno stipendio. Io scrivo il software che lo fa al posto tuo.",
+        "ctaBook": "Prenota una call",
+        "ctaMail": "Scrivimi"
+      },
+      "pain": {
+        "label": "Il problema",
+        "title": "Dove stai buttando tempo (e soldi)",
+        "items": [
+          "Copi dati a mano tra gestionale, Excel e mail.",
+          "Due software che non si parlano. Il ponte sei tu.",
+          "Un foglio Excel che ormai è «il gestionale». Brrr.",
+          "Lo stesso report, rifatto a mano ogni settimana."
+        ],
+        "outro": "Detto in soldoni: stai pagando una persona per fare il lavoro di uno script."
+      },
+      "offer": {
+        "label": "Cosa faccio",
+        "title": "Tre cose. Niente di magico.",
+        "items": [
+          {
+            "title": "Automazioni",
+            "text": "Collego piattaforme e API, sistemo i dati, tolgo i passaggi a mano. Quello che rifai ogni giorno lo fa il computer."
+          },
+          {
+            "title": "Web app e backend",
+            "text": "Applicazioni su misura, manutenibili, fatte per durare. Non per la demo."
+          },
+          {
+            "title": "Strumenti interni e prototipi",
+            "text": "Tool dedicati, fatti in fretta, per tagliare tempi e costi operativi."
+          }
+        ]
+      },
+      "steps": {
+        "label": "Come funziona",
+        "title": "Niente slide, niente fuffa",
+        "items": [
+          "Mi racconti il processo che ti fa perdere tempo.",
+          "Capiamo cosa conviene automatizzare. E cosa no.",
+          "Lo costruisco. Tu torni a fare il tuo lavoro."
+        ]
+      },
+      "why": {
+        "label": "Perché io",
+        "title": "Ci sono già passato",
+        "paragraphs": [
+          "Per quasi 4 anni ho fatto siti e web app per clienti con Spotex, la software house che ho co-fondato. Scadenze, richieste che cambiano, risorse sempre poche: conosco il giro.",
+          "Poi Spotex l'ho chiusa. Quindi sì, so bene cosa succede quando tempo e soldi finiscono.",
+          "E faccio il magazziniere: i processi lenti li vedo da dentro, dal lato di chi li subisce."
+        ],
+        "stackTitle": "Con cosa lavoro",
+        "stack": [
+          "Python",
+          "C",
+          "C++",
+          "JavaScript",
+          "PHP",
+          "Docker",
+          "API REST"
+        ]
+      },
+      "related": {
+        "label": "Da leggere",
+        "title": "Se vuoi farti un'idea prima"
+      },
+      "cta": {
+        "label": "Contatti",
+        "title": "Quanto ti costa non farlo?",
+        "text": "Scrivimi due righe sul processo che ti mangia tempo. Oppure prenota una call e ne parliamo."
       }
     }
   },

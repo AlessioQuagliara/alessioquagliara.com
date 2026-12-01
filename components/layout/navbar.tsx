@@ -17,6 +17,7 @@ export function Navbar() {
     { href: `${home}#chi-sono`, label: navbar.about },
     { href: `${home}#esperienza`, label: navbar.experience },
     { href: `${home}#progetti`, label: navbar.projects },
+    { href: withLang("/sviluppo-web-app-automazioni", locale), label: navbar.services },
     { href: withLang("/blog", locale), label: navbar.blog },
     { href: `${home}#contatti`, label: navbar.contact },
   ];

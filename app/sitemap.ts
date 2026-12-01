@@ -51,6 +51,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: new Date(),
     },
     {
+      url: `${baseUrl}/sviluppo-web-app-automazioni`,
+    },
+    {
       url: `${baseUrl}/blog`,
       lastModified: blogLastModified,
     },

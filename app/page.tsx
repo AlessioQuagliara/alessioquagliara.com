@@ -1,14 +1,37 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
 import { ProjectCard } from "@/components/projects/project-card";
 import { buttonClass } from "@/components/ui/button";
+import { Chips, Section } from "@/components/ui/section";
 import { getLocalizedBlogPosts } from "@/lib/blog";
 import { getFeaturedRepos } from "@/lib/github";
 import { getLocaleFromLang, getMessages, withLang, type Locale } from "@/lib/i18n";
-import { CALENDLY_URL, CONTACT_EMAIL, GITHUB_URL } from "@/lib/site-config";
+import {
+  CALENDLY_URL,
+  CONTACT_EMAIL,
+  GITHUB_URL,
+  INSTAGRAM_URL,
+  LINKEDIN_URL,
+  SITE_URL,
+  YOUTUBE_URL,
+} from "@/lib/site-config";
+
+// Dati strutturati: stessi fatti del profilo LinkedIn e del testo visibile.
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${SITE_URL}/#person`,
+  name: "Alessio Quagliara",
+  url: SITE_URL,
+  image: `${SITE_URL}/profile_image.jpg`,
+  jobTitle: "Sviluppatore web app e automazioni",
+  address: { "@type": "PostalAddress", addressLocality: "Como", addressRegion: "Lombardia", addressCountry: "IT" },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Università Telematica Internazionale UNINETTUNO" },
+  knowsAbout: ["Automazione dei processi", "Sviluppo web app", "Python", "C", "C++", "Docker", "API REST"],
+  sameAs: [LINKEDIN_URL, GITHUB_URL, YOUTUBE_URL, INSTAGRAM_URL],
+};
 
 type HomePageProps = {
   searchParams: Promise<{ lang?: string }>;
@@ -37,29 +60,6 @@ function formatDate(date: string, locale: Locale): string {
   }).format(new Date(date));
 }
 
-/** Sezione della home: ancora, etichetta e titolo sempre uguali. */
-function Section({
-  id,
-  label,
-  title,
-  children,
-}: {
-  id: string;
-  label: string;
-  title: string;
-  children: ReactNode;
-}) {
-  return (
-    <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-20 border-t border-white/10 py-20 sm:py-24">
-      <p className="section-label">{label}</p>
-      <h2 id={`${id}-title`} className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-        {title}
-      </h2>
-      <div className="mt-10">{children}</div>
-    </section>
-  );
-}
-
 /** Righe periodo / titolo / testo per lavoro e formazione. */
 function Timeline({ title, items }: { title: string; items: { period: string; title: string; text: string }[] }) {
   return (
@@ -79,21 +79,6 @@ function Timeline({ title, items }: { title: string; items: { period: string; ti
   );
 }
 
-function Chips({ title, items }: { title: string; items: string[] }) {
-  return (
-    <div>
-      <h3 className="font-mono text-sm text-[#8cb4ff]">{title}</h3>
-      <ul className="mt-3 flex flex-wrap gap-2">
-        {items.map((item) => (
-          <li key={item} className="rounded-md border border-white/15 px-3 py-1 font-mono text-xs text-[#eef4ff]">
-            {item}
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
-
 export default async function HomePage({ searchParams }: HomePageProps) {
   const locale = getLocaleFromLang((await searchParams).lang);
   const { home, projects: projectCopy } = getMessages(locale).site;
@@ -103,6 +88,10 @@ export default async function HomePage({ searchParams }: HomePageProps) {
 
   return (
     <div className="mx-auto max-w-5xl px-6">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c") }}
+      />
       <section className="grid items-center gap-12 py-20 sm:py-28 md:grid-cols-[1fr_auto]">
         <div>
           <p className="section-label">{hero.eyebrow}</p>

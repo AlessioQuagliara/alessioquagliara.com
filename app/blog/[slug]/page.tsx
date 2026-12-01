@@ -127,6 +127,7 @@ export default async function BlogPostPage({
     dateModified: localizedPost.updatedAt ?? localizedPost.publishedAt,
     author: {
       "@type": "Person",
+      "@id": "https://alessioquagliara.com/#person",
       name: "Alessio Quagliara",
       url: "https://alessioquagliara.com",
     },

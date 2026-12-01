@@ -1,10 +1,10 @@
 {
   "site": {
     "metadata": {
-      "defaultTitle": "Alessio Quagliara | Web developer",
-      "defaultDescription": "I build web applications and study Computer Engineering. Here are the projects I've worked on and the articles I write.",
+      "defaultTitle": "Alessio Quagliara | Web app and automation developer",
+      "defaultDescription": "I build web apps and automations in Python, C and C++ for freelancers and small businesses. Based in Como, Italy. Projects and articles.",
       "ogTitle": "Alessio Quagliara",
-      "ogDescription": "I build web applications and study Computer Engineering.",
+      "ogDescription": "Web apps and automations in Python, C and C++. Como, Italy.",
       "locale": "en_US"
     },
     "layout": {
@@ -13,13 +13,14 @@
         "about": "About",
         "experience": "Experience",
         "projects": "Projects",
-        "blog": "Blog",
-        "contact": "Contact",
         "languageLabel": "Language",
         "languageIt": "IT",
         "languageEn": "EN",
         "openMenu": "Open menu",
-        "closeMenu": "Close menu"
+        "closeMenu": "Close menu",
+        "services": "Services",
+        "blog": "Blog",
+        "contact": "Contact"
       },
       "footer": {
         "allRightsReserved": "All rights reserved.",
@@ -29,14 +30,14 @@
     },
     "home": {
       "metadata": {
-        "title": "Alessio Quagliara | Web development and Computer Engineering",
-        "description": "I build web applications and study Computer Engineering. Here I collect the projects I've worked on and write about software development."
+        "title": "Alessio Quagliara | Web apps and automation, Como",
+        "description": "Web app and automation developer (Python, C, C++) in Como, Italy. For freelancers and small businesses that want less repetitive manual work. Projects and blog."
       },
       "hero": {
-        "eyebrow": "Web developer · Computer Engineering",
+        "eyebrow": "Web apps & automation · Como",
         "title": "I'm Alessio Quagliara.",
-        "subtitle": "I build web applications and study computer engineering.",
-        "description": "Here I collect the projects I've worked on and write about software development: choices, attempts and things I'm still learning.",
+        "subtitle": "I build web apps and automations. Python, C and C++.",
+        "description": "For freelancers and small businesses still doing repetitive stuff by hand. Meanwhile I study Computer Engineering and write about choices, attempts and things that didn't work out.",
         "ctaProjects": "Projects",
         "ctaBlog": "Articles",
         "photoAlt": "Portrait of Alessio Quagliara"
@@ -45,17 +46,22 @@
         "label": "About",
         "title": "In short",
         "paragraphs": [
-          "I study Computer Engineering at UNINETTUNO, Intelligent Systems track.",
-          "At Spotex I built websites and web applications for clients. Today I also work in a warehouse."
+          "I study Computer Engineering at UNINETTUNO, Intelligent Systems track. I mostly work in C, C++ and Python.",
+          "For almost 4 years, with Spotex, I built websites and web apps for clients: requests, deadlines and never enough resources.",
+          "Today I build web apps and automations for freelancers and small businesses. And I work in a warehouse, where I watch flows and friction points. Free material."
         ],
         "stackTitle": "What I use",
         "stack": [
           "Python",
+          "C",
+          "C++",
           "Flask",
           "Jinja2",
           "HTMX",
-          "C",
-          "Docker"
+          "JavaScript",
+          "PHP",
+          "Docker",
+          "API REST"
         ]
       },
       "experience": {
@@ -64,14 +70,19 @@
         "workTitle": "Work",
         "work": [
           {
-            "period": "Today",
+            "period": "Since Nov 2026",
+            "title": "Web apps and automation",
+            "text": "I connect platforms and APIs, clean up data, build internal tools. Less manual work for freelancers and small businesses."
+          },
+          {
+            "period": "Since 2022",
             "title": "Warehouse",
-            "text": "I also work in a warehouse while I study."
+            "text": "I work in a warehouse. Not much to say, but you see how companies actually work."
           },
           {
             "period": "2023–2026",
             "title": "Spotex SRL",
-            "text": "A software house founded with partners, then closed. I built websites and web applications for clients there."
+            "text": "Co-founder. A software house with partners, then closed. Web apps, backends, integrations and deploys for clients."
           },
           {
             "period": "2022",
@@ -79,9 +90,14 @@
             "text": "My first web agency. Clients yes, margins no. That's when I moved everything to development."
           },
           {
-            "period": "2019–2021",
+            "period": "2020–2023",
             "title": "Lyara and dropshipping",
             "text": "Shopify, ads, copy, content. I lost money and gained a trade."
+          },
+          {
+            "period": "2017–2022",
+            "title": "Bennet",
+            "text": "Butcher, deli counter, shelf stacker. The result had to be ready every day, not \"when the project is done\"."
           }
         ],
         "educationTitle": "Education",
@@ -105,6 +121,16 @@
             "period": "2012–2016",
             "title": "Automation Technician diploma",
             "text": "Istituto Tecnico Padri Somaschi. Automation, electronics, PLCs."
+          },
+          {
+            "period": "Certification",
+            "title": "Artificial intelligence fundamentals",
+            "text": "Machine learning, the basics."
+          },
+          {
+            "period": "Certification",
+            "title": "Software architecture fundamentals",
+            "text": "How software stays standing. The basics."
           }
         ]
       },
@@ -123,7 +149,7 @@
       "contact": {
         "label": "Contact",
         "title": "A couple of lines will do",
-        "text": "A job opportunity, a proposal, a question about a project or an article? Same email as always.",
+        "text": "A process you still do by hand, a web app, a job offer or a question about an article? Same email as always.",
         "cta": "Send me an email",
         "book": "Let's talk"
       }
@@ -176,6 +202,85 @@
         "title": "This path is just getting started.",
         "text": "I'm still collecting experiments and mistakes. Come back soon or explore everything.",
         "cta": "View all articles"
+      }
+    },
+    "services": {
+      "metadata": {
+        "title": "Web app and automation development | Alessio Quagliara",
+        "description": "Custom web apps and automations for freelancers and small businesses. Less repetitive manual work, less wasted time and money. Python, C, C++. Como, Italy."
+      },
+      "hero": {
+        "eyebrow": "Services · Como",
+        "title": "Web app and automation development for freelancers and small businesses.",
+        "text": "Every hour spent copying data from one program to another costs you. In your own time or in a salary. I write the software that does it for you.",
+        "ctaBook": "Book a call",
+        "ctaMail": "Email me"
+      },
+      "pain": {
+        "label": "The problem",
+        "title": "Where your time (and money) goes",
+        "items": [
+          "You copy data by hand between your management software, Excel and email.",
+          "Two tools that don't talk to each other. You're the bridge.",
+          "An Excel sheet that has quietly become \"the system\". Brrr.",
+          "The same report, rebuilt by hand every week."
+        ],
+        "outro": "Bottom line: you're paying a person to do a script's job."
+      },
+      "offer": {
+        "label": "What I do",
+        "title": "Three things. Nothing magic.",
+        "items": [
+          {
+            "title": "Automation",
+            "text": "I connect platforms and APIs, clean up data, remove the manual steps. What you redo every day, the computer does."
+          },
+          {
+            "title": "Web apps and backends",
+            "text": "Custom, maintainable applications built to last. Not for the demo."
+          },
+          {
+            "title": "Internal tools and prototypes",
+            "text": "Dedicated tools, built fast, to cut operating time and costs."
+          }
+        ]
+      },
+      "steps": {
+        "label": "How it works",
+        "title": "No slides, no fluff",
+        "items": [
+          "You tell me about the process that eats your time.",
+          "We figure out what's worth automating. And what isn't.",
+          "I build it. You get back to your actual job."
+        ]
+      },
+      "why": {
+        "label": "Why me",
+        "title": "Been there",
+        "paragraphs": [
+          "For almost 4 years I built websites and web apps for clients with Spotex, the software house I co-founded. Deadlines, shifting requests, never enough resources: I know the drill.",
+          "Then I closed Spotex. So yes, I know exactly what happens when time and money run out.",
+          "And I work in a warehouse: I see slow processes from the inside, from the side of the people stuck with them."
+        ],
+        "stackTitle": "What I work with",
+        "stack": [
+          "Python",
+          "C",
+          "C++",
+          "JavaScript",
+          "PHP",
+          "Docker",
+          "API REST"
+        ]
+      },
+      "related": {
+        "label": "Further reading",
+        "title": "If you want to get an idea first"
+      },
+      "cta": {
+        "label": "Contact",
+        "title": "How much is not doing it costing you?",
+        "text": "Send me a couple of lines about the process that eats your time. Or book a call and we'll talk."
       }
     }
   },
